@@ -1079,7 +1079,7 @@ td.centered {
 		grid-template-columns: 3.5rem repeat(3, 1fr);
 		grid-template-areas: "a b d f" "a c e g";
 		column-gap: 0.5rem;
-		padding: 0.5rem 0.15rem;
+		padding: 0.25rem 0.15rem;
 		border-bottom: 1px solid var(--bs-table-border-color);
 	}
 
@@ -1090,21 +1090,17 @@ td.centered {
 
 	#statsbox tr > :nth-child(1) { grid-area: a; align-self: center; text-align: left !important; }
 	#statsbox tr > :nth-child(2) { grid-area: b; }
-	#statsbox tr > :nth-child(3) { grid-area: c; font-size: 0.8em; opacity: 0.75; }
+	#statsbox tr > :nth-child(3) { grid-area: c; }
 	#statsbox tr > :nth-child(4) { grid-area: d; }
-	#statsbox tr > :nth-child(5) { grid-area: e; font-size: 0.8em; opacity: 0.75; }
+	#statsbox tr > :nth-child(5) { grid-area: e; }
 	#statsbox tr > :nth-child(6) { grid-area: f; }
-	#statsbox tr > :nth-child(7) { grid-area: g; font-size: 0.8em; }
+	#statsbox tr > :nth-child(7) { grid-area: g; }
 
 	#statsbox td[colspan] {
 		grid-column: 1 / -1;
 	}
 
 	/* Compact view (switch on the trophies page, html.zkb-compact) */
-	.zkb-compact .personal-records {
-		--bs-gutter-y: 0.75rem;
-	}
-
 	.zkb-compact .personal-records > * {
 		flex: 0 0 100%;
 		max-width: 100%;
@@ -1142,20 +1138,9 @@ td.centered {
 		font-size: 2rem;
 	}
 
-	.zkb-compact .personal-records h5 {
-		font-size: 0.8rem;
-		text-transform: uppercase;
-		opacity: 0.7;
-	}
-
-	.zkb-compact .personal-records .fs-5 {
-		font-size: 1rem !important;
-	}
-
 	.zkb-compact .first-kills > * {
 		flex: 0 0 25%;
 		max-width: 25%;
-		font-size: 0.7rem;
 	}
 
 	.zkb-compact .first-kills :is(.shipImageSpan, .shipImageRender) {
